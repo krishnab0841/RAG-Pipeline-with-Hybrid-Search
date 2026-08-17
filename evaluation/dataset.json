@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What is the company's remote work policy?",
+    "expected_source": "employee_handbook.pdf",
+    "expected_page": 12,
+    "expected_answer": "Employees are allowed to work remotely up to 3 days a week with manager approval."
+  },
+  {
+    "question": "Who is the CEO of the company?",
+    "expected_source": "company_overview.txt",
+    "expected_page": null,
+    "expected_answer": "The CEO of the company is Jane Doe."
+  },
+  {
+    "question": "What are the core values of the organization?",
+    "expected_source": "culture_and_values.md",
+    "expected_page": null,
+    "expected_answer": "The core values are Integrity, Innovation, and Customer Success."
+  }
+]
